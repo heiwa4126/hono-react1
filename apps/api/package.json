@@ -7,14 +7,14 @@
 		"start": "node dist/index.js"
 	},
 	"dependencies": {
-		"@hono/node-server": "^2.1.11",
+		"@hono/node-server": "^2.2.0",
 		"@shared/app": "workspace:*",
-		"hono": "^4.13.28"
+		"hono": "^5.0.5"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.12",
 		"esbuild": "^0.28.2",
-		"tsx": "^4.23.15",
-		"typescript": "^7.0.2"
+		"tsx": "^4.23.16",
+		"typescript": "^7.1.2"
 	}
 }

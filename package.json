@@ -22,10 +22,10 @@
 		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
-		"hono": "^4.13.28",
+		"hono": "^5.0.5",
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
-		"typescript": "^7.0.2"
+		"typescript": "^7.1.2"
 	}
 }
